@@ -1,0 +1,28 @@
+.page-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(to bottom right, #2c3e50, #34495e);
+  color: white;
+}
+
+.page-loader span {
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 3px solid #ffffff40;
+  border-top-color: #1abc9c;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-loader span {
+    animation: page-loader-spin 0.8s linear infinite;
+  }
+}
+
+@keyframes page-loader-spin {
+  to { transform: rotate(1turn); }
+}

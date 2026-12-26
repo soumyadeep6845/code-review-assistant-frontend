@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Navigate, Outlet } from "react-router-dom";
 import { jwtDecode } from "jwt-decode";
+import PageLoader from "../components/PageLoader";
 import { apiClient } from "../api/ApiClient";
 
 const isValidToken = (token: string) => {
@@ -51,7 +52,7 @@ const ProtectedRoute = () => {
   }, []);
 
   if (isAuthenticated === null) {
-    return <div>Loading...</div>; // Show loading while verifying
+    return <PageLoader />;
   }
 
   return isAuthenticated ? <Outlet /> : <Navigate to="/auth" replace />;
