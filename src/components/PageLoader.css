@@ -3,9 +3,8 @@
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  width: 100vw;
-  min-height: 100vh;
-  min-height: 100dvh;
+  position: fixed;
+  inset: 0;
   background: linear-gradient(to bottom right, #2c3e50, #34495e);
   color: white;
 }
